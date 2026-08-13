@@ -12,8 +12,8 @@ Redmine::Plugin.register :redmine_scheduler do
   author 'Rick Barrette'
   description 'Provides scheduled execution triggers for Redmine plugins via custom hooks.'
   version '2026.8.0'
-  url 'https://github.com/rickbarrette/redmine_qbo/redmine_scheduler'
-  author_url 'https://github.com/rickbarrette/redmine_qbo'
+  url 'https://github.com/rickbarrette/redmine_scheduler'
+  author_url 'https://github.com/rickbarrette'
 
   # Require the core scheduler runner logic
   requires_redmine version_or_higher: '5.0.0'
